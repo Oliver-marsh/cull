@@ -3,7 +3,7 @@
  * Change SITE_URL if the site moves to a different address.
  */
 export const SITE_URL = 'https://cull-photos.netlify.app';
-export const REPO_URL = 'https://github.com/';
+export const REPO_URL = 'https://github.com/Oliver-marsh/cull';
 
 /**
  * Google Search Console "HTML tag" verification code: paste only the content="..."
