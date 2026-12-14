@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cull – Free photo culling tool in your browser, with controller support</title>
+    <meta name="description" content="Cull is a free photo culling tool that runs in your browser. Step through a folder of JPEGs with a game controller or keyboard and keep the best shots. No uploads, no account, nothing to install." />
+    <meta name="keywords" content="free photo culling tool, cull photos in browser, photo culling with controller, photo culling software, photo selection app, keep best photos, culling JPEGs, Xbox controller photo viewer" />
+    <link rel="canonical" href="%SITE_URL%/" />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:title" content="Cull – Free photo culling in your browser" />
+    <meta property="og:description" content="Step through your photos with a controller or keyboard and keep the good ones. Free, private, nothing uploaded." />
+    <!--head-common-->
+    <link rel="stylesheet" href="/src/site/site.css" />
+    <script type="module" src="/src/site/site.ts"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Cull",
+        "url": "%SITE_URL%/",
+        "description": "A free photo culling tool that runs in your browser. Step through a folder of JPEGs with a game controller or keyboard and keep the best shots.",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Windows, macOS, Linux (Chrome, Edge, Firefox, Safari)",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "browserRequirements": "Requires a desktop browser. Chrome or Edge recommended."
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="/" aria-label="Cull home"><span class="mark" aria-hidden="true"><i></i></span>Cull</a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="#how">How it works</a>
+          <a href="#controller">Controller</a>
+          <a href="#privacy">Privacy</a>
+          <a href="/about/">About</a>
+          <a class="btn btn-gold btn-sm" href="/app/">Start culling</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="hero">
+        <div class="wrap">
+          <span class="eyebrow"><b>Free</b> · runs in your browser · nothing uploaded</span>
+          <h1>Cull your photos.<br /><em>One at a time.</em></h1>
+          <p class="lead">
+            Cull is a free photo culling tool. Open a folder of JPEGs, flick through them with a game controller or
+            your keyboard, and keep the good ones. No account, no install, and your photos never leave your computer.
+          </p>
+          <div class="cta">
+            <a class="btn btn-gold btn-big" href="/app/">Start culling</a>
+            <a class="btn btn-ghost btn-big" href="#how">How it works</a>
+          </div>
+          <p class="fine">Best in Chrome or Edge on a PC or Mac · also works in Firefox and Safari</p>
+
+          <div class="mock" role="img" aria-label="The Cull culling screen: one large photo, a keep badge, controller hints and a filmstrip">
+            <svg class="mock-photo" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#1b1f3b" />
+                  <stop offset="0.45" stop-color="#7a3f5c" />
+                  <stop offset="0.72" stop-color="#e58a4e" />
+                  <stop offset="1" stop-color="#f6c66b" />
+                </linearGradient>
+                <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#e2a35e" />
+                  <stop offset="1" stop-color="#1a1d33" />
+                </linearGradient>
+                <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+                  <stop offset="0" stop-color="#fff3c9" />
+                  <stop offset="0.4" stop-color="#ffd27a" />
+                  <stop offset="1" stop-color="#ffd27a" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              <rect width="1600" height="900" fill="url(#sky)" />
+              <circle cx="980" cy="520" r="210" fill="url(#sun)" />
+              <path d="M0 560 L180 400 L300 470 L470 300 L640 480 L760 410 L900 520 L1080 360 L1250 470 L1400 330 L1600 500 V620 H0Z" fill="#3a2440" opacity="0.85" />
+              <path d="M0 600 L220 470 L380 540 L560 430 L720 560 L880 500 L1040 580 L1240 450 L1420 560 L1600 480 V640 H0Z" fill="#241a33" />
+              <rect y="620" width="1600" height="280" fill="url(#lake)" />
+              <rect y="620" width="1600" height="280" fill="#0a0b14" opacity="0.35" />
+              <g stroke="#ffe2a0" stroke-linecap="round" opacity="0.55">
+                <line x1="900" y1="660" x2="1060" y2="660" stroke-width="5" />
+                <line x1="930" y1="700" x2="1030" y2="700" stroke-width="4" />
+                <line x1="950" y1="740" x2="1010" y2="740" stroke-width="3" />
+              </g>
+              <path d="M0 900 L0 760 Q 200 730 360 790 T 700 800 L 700 900Z" fill="#07070c" />
+            </svg>
+            <div class="mock-top">
+              <span class="mock-chip">IMG_0412.JPG · 1/250 s · f/5.6 · ISO 200 · 35 mm</span>
+              <span class="mock-chip mock-kept">★ Kept</span>
+            </div>
+            <div class="mock-legend" aria-hidden="true">
+              <span class="hint"><span class="g face a">A</span> Keep</span>
+              <span class="hint"><span class="g face b">B</span> Unkeep</span>
+              <span class="hint"><span class="g face y">Y</span> Zoom</span>
+              <span class="hint"><span class="g pill">LB</span><span class="g pill">RB</span> Skip 10</span>
+            </div>
+            <div class="mock-strip" aria-hidden="true">
+              <span style="background: linear-gradient(160deg, #2b4a6b, #c98b5a)"></span>
+              <span class="k" style="background: linear-gradient(160deg, #3c2f4f, #e09a5f)"></span>
+              <span style="background: linear-gradient(160deg, #1f3a35, #9bb59a)"></span>
+              <span style="background: linear-gradient(160deg, #452d3d, #f0b072)"></span>
+              <span class="on k" style="background: linear-gradient(160deg, #1b1f3b, #e58a4e)"></span>
+              <span style="background: linear-gradient(160deg, #2a2a33, #6d7c95)"></span>
+              <span class="k" style="background: linear-gradient(160deg, #523b2a, #d9b37a)"></span>
+              <span style="background: linear-gradient(160deg, #18323f, #5aa1b3)"></span>
+              <span style="background: linear-gradient(160deg, #3a3326, #c9a35b)"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section id="how">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="kicker">Swipe and keep</span>
+            <h2>The fastest way through a memory card.</h2>
+            <p>
+              Culling is about one decision per photo: keep it or move on. Cull gives you a full-screen photo and two
+              buttons, so you can get through hundreds of shots from the sofa.
+            </p>
+          </div>
+          <div class="cards">
+            <div class="card">
+              <span class="step">1</span>
+              <h3>Choose a folder</h3>
+              <p>Pick the folder your camera dumped its JPEGs into. Cull sorts them by capture time and groups them by day.</p>
+            </div>
+            <div class="card">
+              <span class="step">2</span>
+              <h3>Flick through</h3>
+              <p>Left and right to move, hold to fly through a burst. Zoom to 100% to check focus, and the zoom stays put as you move between frames.</p>
+            </div>
+            <div class="card">
+              <span class="step">3</span>
+              <h3>Keep the good ones</h3>
+              <p>Press A or Space to keep. In Chrome or Edge, keepers are copied into a <strong>Keepers</strong> folder. In other browsers, download them as a zip.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="controller" class="alt">
+        <div class="wrap split">
+          <div>
+            <span class="kicker">Controller support</span>
+            <h2>Cull from the sofa with a game controller.</h2>
+            <p class="lead" style="margin: 0; text-align: left; font-size: 17px">
+              Plug in an Xbox or PlayStation controller, or connect one over Bluetooth, and press any button. Cull shows
+              the right button icons for your pad. Everything also works from the keyboard.
+            </p>
+            <ul class="ticks">
+              <li><strong>Hold to fly</strong> through long bursts, with a gentle rumble on every keep.</li>
+              <li><strong>100% zoom</strong> on Y, then pan with the right stick to check focus.</li>
+              <li><strong>Jump by day</strong> on the start screen, and pick up where you left off next time.</li>
+            </ul>
+          </div>
+          <div class="controls">
+            <table>
+              <thead>
+                <tr><th scope="col">Action</th><th scope="col">Controller</th><th scope="col">Keyboard</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Next / previous</td><td>D-pad or left stick</td><td><span class="gs"><kbd class="g key">←</kbd><kbd class="g key">→</kbd></span></td></tr>
+                <tr><td>Keep</td><td><span class="g face a">A</span></td><td><kbd class="g key">Space</kbd></td></tr>
+                <tr><td>Unkeep</td><td><span class="g face b">B</span></td><td><kbd class="g key">⌫</kbd></td></tr>
+                <tr><td>100% zoom</td><td><span class="g face y">Y</span></td><td><kbd class="g key">Z</kbd></td></tr>
+                <tr><td>Filmstrip</td><td><span class="g face x">X</span></td><td><kbd class="g key">F</kbd></td></tr>
+                <tr><td>Back / forward 10</td><td><span class="gs"><span class="g pill">LB</span><span class="g pill">RB</span></span></td><td><span class="gs"><kbd class="g key">PgUp</kbd><kbd class="g key">PgDn</kbd></span></td></tr>
+                <tr><td>Previous / next keeper</td><td><span class="gs"><span class="g pill">LT</span><span class="g pill">RT</span></span></td><td><span class="gs"><kbd class="g key">,</kbd><kbd class="g key">.</kbd></span></td></tr>
+                <tr><td>Menu</td><td><span class="g pill">Menu</span></td><td><kbd class="g key">Esc</kbd></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="privacy">
+        <div class="wrap">
+          <div class="sec-head center">
+            <span class="kicker">Local only</span>
+            <h2>Your photos never leave your computer.</h2>
+            <p>Cull is just a web page that runs on your machine. There is no server that sees your pictures.</p>
+          </div>
+          <div class="privacy-big">
+            <div class="card">
+              <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5" /><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" /><path d="M3 3l18 18" /></svg></div>
+              <h3>No uploads</h3>
+              <p>Photos are read straight from your drive by your browser.</p>
+            </div>
+            <div class="card">
+              <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M5.6 5.6l12.8 12.8" /></svg></div>
+              <h3>No tracking</h3>
+              <p>No analytics, no ads, no cookies, no account.</p>
+            </div>
+            <div class="card">
+              <div class="icon"><svg viewBox="0 0 24 24"><path d="M5 12.5l4 4L19 7" /></svg></div>
+              <h3>Originals untouched</h3>
+              <p>Cull only copies keepers. It never moves, renames or deletes your files.</p>
+            </div>
+            <div class="card">
+              <div class="icon"><svg viewBox="0 0 24 24"><path d="M2 8.8a15 15 0 0 1 20 0" /><path d="M5 12.6a10 10 0 0 1 14 0" /><path d="M8.5 16.4a5 5 0 0 1 7 0" /><circle cx="12" cy="20" r="1" /></svg></div>
+              <h3>Works offline</h3>
+              <p>Install it as an app and it keeps working with no internet.</p>
+            </div>
+          </div>
+          <p style="text-align: center; margin-top: 28px"><a href="/privacy/">Read the privacy policy</a></p>
+        </div>
+      </section>
+
+      <section id="browsers" class="alt">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="kicker">Best browsers</span>
+            <h2>Made for a computer and a big screen.</h2>
+            <p>Cull works in any modern desktop browser. Chrome and Edge can save straight into a folder, so they get the full experience.</p>
+          </div>
+          <div class="browsers">
+            <div class="browser best">
+              <span class="badge">Full mode</span>
+              <h3>Chrome and Edge</h3>
+              <p>Keepers are copied into a <strong>Keepers</strong> folder next to your photos as you go. Recent folders reopen with one click.</p>
+            </div>
+            <div class="browser">
+              <span class="badge">Basic mode</span>
+              <h3>Firefox and Safari</h3>
+              <p>Everything works the same, but these browsers can't save into folders, so you download your keepers as a zip at the end.</p>
+            </div>
+            <div class="browser">
+              <span class="badge">Not supported</span>
+              <h3>Phones and tablets</h3>
+              <p>Cull needs a folder of photos on a drive and a keyboard or controller. Open it on your PC or Mac instead.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="wrap">
+          <div class="sec-head center">
+            <span class="kicker">Questions</span>
+            <h2>Good to know</h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>Is Cull really free?</summary>
+              <p>Yes. There are no ads, accounts or paid tiers. It is a small tool made for photographers.</p>
+            </details>
+            <details>
+              <summary>Which file types does it open?</summary>
+              <p>JPEGs (.jpg and .jpeg). If you shoot RAW + JPEG, cull the JPEGs and use the file names to pick out the matching RAW files.</p>
+            </details>
+            <details>
+              <summary>Where do my keepers go?</summary>
+              <p>In Chrome and Edge, copies go into a folder called <strong>Keepers</strong> inside the folder you opened. In Firefox and Safari you download them as a zip file.</p>
+            </details>
+            <details>
+              <summary>Can I stop and carry on later?</summary>
+              <p>Yes. Cull remembers where you got to and what you kept for each folder, in your browser's own storage on your computer.</p>
+            </details>
+            <details>
+              <summary>Which controllers work?</summary>
+              <p>Xbox and PlayStation controllers, wired or over Bluetooth, and most other pads your browser recognises. Press a button once after connecting so the browser can see it.</p>
+            </details>
+            <details>
+              <summary>How many photos can it handle?</summary>
+              <p>Thousands. Thumbnails are made in the background and cached, so reopening a big folder is quick.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <div class="final">
+        <div class="wrap">
+          <h2>Ready to find your best shots?</h2>
+          <p>Free, private and ready in your browser right now.</p>
+          <a class="btn btn-gold btn-big" href="/app/">Start culling</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap">
+        <a class="logo" href="/"><span class="mark" aria-hidden="true"><i></i></span>Cull</a>
+        <span>Free photo culling in your browser.</span>
+        <nav aria-label="Footer">
+          <a href="/app/">Open Cull</a>
+          <a href="/about/">About</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="%REPO_URL%">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Cull – a free, private photo culling tool</title>
+    <meta name="description" content="Why Cull exists, how it works and what it does with your files. A free photo culling tool for photographers that runs entirely in your browser." />
+    <link rel="canonical" href="%SITE_URL%/about/" />
+    <meta property="og:url" content="%SITE_URL%/about/" />
+    <meta property="og:title" content="About Cull" />
+    <meta property="og:description" content="A free photo culling tool that runs entirely in your browser, with game controller support." />
+    <!--head-common-->
+    <link rel="stylesheet" href="/src/site/site.css" />
+    <script type="module" src="/src/site/site.ts"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="/" aria-label="Cull home"><span class="mark" aria-hidden="true"><i></i></span>Cull</a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="/#how">How it works</a>
+          <a href="/about/" aria-current="page">About</a>
+          <a href="/privacy/">Privacy</a>
+          <a class="btn btn-gold btn-sm" href="/app/">Start culling</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="page">
+      <article class="prose wrap">
+        <span class="kicker">About</span>
+        <h1>A calm, quick way to pick your best photos.</h1>
+        <p>
+          After a shoot you often have hundreds of near-identical frames. Most photo software makes culling feel like
+          admin: small thumbnails, menus, star ratings and catalogues. <strong>Cull</strong> does one thing. It shows
+          you one photo at a time, full screen, and asks a single question: keep it or not?
+        </p>
+        <p>
+          It works with a game controller, so you can sit back and work through a card from the sofa, or with the
+          keyboard if you prefer.
+        </p>
+
+        <h2>How it works</h2>
+        <ul>
+          <li><strong>Choose a folder</strong> of JPEGs. Cull reads the capture time from each photo and puts them in order, grouped by day.</li>
+          <li><strong>Step through</strong> with the D-pad, stick or arrow keys. Hold to move fast through bursts.</li>
+          <li><strong>Keep</strong> with A or Space. In Chrome and Edge the photo is copied into a <strong>Keepers</strong> folder inside the folder you opened. In Firefox and Safari you download your keepers as a zip when you are done.</li>
+          <li><strong>Zoom to 100%</strong> with Y or Z to check focus. The zoom can stay on as you move, which is handy for bursts.</li>
+          <li><strong>Pick up later.</strong> Cull remembers your place and your keepers for each folder.</li>
+        </ul>
+
+        <h2>Your files are safe</h2>
+        <p>
+          Cull never moves, renames or deletes your photos. Keeping a photo makes a copy. Unkeeping removes only that
+          copy, and only if it is an exact match. If a different file with the same name is already in Keepers, Cull
+          leaves it alone.
+        </p>
+
+        <h2>Private by design</h2>
+        <p>
+          Everything happens in your browser on your own computer. Your photos are not uploaded anywhere, and Cull has
+          no analytics, ads or accounts. See the <a href="/privacy/">privacy policy</a> for the details.
+        </p>
+
+        <h2>Browser support</h2>
+        <ul>
+          <li><strong>Chrome and Edge (desktop):</strong> full mode, with keepers saved straight into a folder.</li>
+          <li><strong>Firefox and Safari (desktop):</strong> basic mode, with keepers downloaded as a zip.</li>
+          <li><strong>Phones and tablets:</strong> not supported. Cull is built for a computer.</li>
+        </ul>
+        <p>You can also install Cull as an app from Chrome or Edge's address bar, and it will work offline.</p>
+
+        <h2>Source code</h2>
+        <p>The code is on <a href="%REPO_URL%">GitHub</a>. Ideas and bug reports are welcome there.</p>
+
+        <p style="margin-top: 40px"><a class="btn btn-gold btn-big" href="/app/">Start culling</a></p>
+      </article>
+    </main>
+    <footer class="foot">
+      <div class="wrap">
+        <a class="logo" href="/"><span class="mark" aria-hidden="true"><i></i></span>Cull</a>
+        <span>Free photo culling in your browser.</span>
+        <nav aria-label="Footer">
+          <a href="/app/">Open Cull</a>
+          <a href="/about/">About</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="%REPO_URL%">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
