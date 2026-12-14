@@ -2,7 +2,7 @@
  * Site-wide settings used at build time (see vite.config.ts).
  * Change SITE_URL if the site moves to a different address.
  */
-export const SITE_URL = 'https://cull-photos.netlify.app';
+export const SITE_URL = 'https://cullphotos.netlify.app';
 export const REPO_URL = 'https://github.com/Oliver-marsh/cull';
 
 /**

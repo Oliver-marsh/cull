@@ -2,7 +2,7 @@
 
 **Free photo culling in your browser.** Open a folder of JPEGs, step through them one at a time with a game controller or keyboard, and keep the good ones. Nothing is uploaded: everything runs on your own computer.
 
-Live site: https://cull-photos.netlify.app
+Live site: https://cullphotos.netlify.app
 
 ## Features
 
