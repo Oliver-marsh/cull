@@ -9,4 +9,4 @@ export const REPO_URL = 'https://github.com/Oliver-marsh/cull';
  * Google Search Console "HTML tag" verification code: paste only the content="..."
  * value here, e.g. 'abc123XYZ'. Leave empty until you have one.
  */
-export const GOOGLE_SITE_VERIFICATION = '';
+export const GOOGLE_SITE_VERIFICATION = '85PsU2LGE8TakO6kFOtpE4PnOzGvorpRj7G4ankwOVM';
